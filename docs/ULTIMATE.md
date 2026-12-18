@@ -84,7 +84,7 @@
 - 应用名：`iDroid Ultimate`（AndroidManifest `android:label`、欢迎页 `welcome_title`）
 - 包名 / Java 包 / JNI 符号：`io.github.z65862673.idroid`（原 `dev.idroid.panel`），197 个跟踪文件中的引用同步更新；JNI 符号 `io_github_z65862673_idroid`。
 - 启动器图标、单色图标与开机动画配色：由原绿色 `#3DDC84` 改为紫色 `#8B5CF6`，经 `tools/gen_logo.py` 重新生成；`BootAnimation.java` 同步。
-- 更新检查指向 fork 仓库 `z65862673-rgb/iDroid`（上游 release 源不适用于本构建；若 fork 尚未发布 release，更新检查将找不到新版本，属预期）。
+- 更新检查指向 fork 仓库 `z65862673-rgb/iDroid`，与已发布的 Release `v1.0-ultimate`（附件 `iDroid-v1.0-ultimate.apk`）匹配。
 - 保留上游 LICENSE、NOTICES 与署名；提交均带 `Signed-off-by`（DCO）。
 
 ## 4. 构建说明与产物
@@ -114,6 +114,7 @@
 - 已验证：`git` 提交历史完整含 DCO；`scripts/build.sh` 退出 0；`scripts/build-fwprep.sh android` 退出 0；`scripts/build-apk.sh` 退出 0；APK 用 `apksigner verify` 校验、`aapt2 dump badging` 核对包名/版本/应用名、`unzip -l` 核对条目。
 - 未验证：没有 arm64 Android 真机/模拟器，未运行 `tests/` 真机用例、未实际启动 iOS 用户态；GPU 源码库在无 Xcode 环境下未运行其 Rust 测试。合入的内核/GPU 性能改动建议在真机上按上游 `scripts/test-gpu.sh`、`scripts/test-guest.sh` 回归。
 - 该 APK 为调试签名、版本名 `1.0-ultimate`，用于自用与测试；重新分发请遵守 GPL-3.0-or-later 与 TRADEMARKS.md。
+- 最终发布包：包名 `io.github.z65862673.idroid`、`versionCode 1253`，31,991,534 字节，SHA-256 `caf25ed18ad8090bb2f6f38b01ae107f08b569d3a2b584b1bcb9611965a69c4b`；已作为 Release `v1.0-ultimate` 的附件发布到 `z65862673-rgb/iDroid`，并复制到桌面 `iDroid-Ultimate-1.0.apk`。
 
 ## 7. 复现 / 回滚
 
