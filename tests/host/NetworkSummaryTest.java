@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 
-package io.github.xukai1567.idroid;
+package io.github.z65862673.idroid;
 
 import java.io.DataOutputStream;
 import java.io.File;

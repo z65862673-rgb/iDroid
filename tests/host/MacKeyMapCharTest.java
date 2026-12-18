@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
-package io.github.xukai1567.idroid;
+package io.github.z65862673.idroid;
 
 /** Tests for MacKeyMap.charKey: what key a committed character is typed with. */
 public final class MacKeyMapCharTest {

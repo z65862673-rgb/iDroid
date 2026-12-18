@@ -10,7 +10,7 @@ import tempfile
 import unittest
 
 
-PANEL = Path(__file__).resolve().parents[2] / "app/src/io/github/xukai1567/idroid"
+PANEL = Path(__file__).resolve().parents[2] / "app/src/io/github/z65862673/idroid"
 
 # Only platform types and the unused Wi-Fi notification are substituted. Compile
 # the whole production NetworkLink; invoke its publisher without a network service.
@@ -86,14 +86,14 @@ STUBS = {
         public static int w(String tag, String message) { return 0; }
         public static int w(String tag, String message, Throwable cause) { return 0; }
     """,
-    "io.github.xukai1567.idroid.WifiLink": """
+    "io.github.z65862673.idroid.WifiLink": """
         static void refresh() { throw new AssertionError("unexpected Wi-Fi notification"); }
     """,
 }
 
 # This driver also runs on Android with the real platform classes. Only its
 # locally constructed LinkProperties are used; no network state is queried.
-DRIVER = r"""package io.github.xukai1567.idroid;
+DRIVER = r"""package io.github.z65862673.idroid;
 
 import android.net.ConnectivityManager;
 import android.net.LinkProperties;
@@ -330,7 +330,7 @@ class NetworkDnsTest(unittest.TestCase):
 
     def replay(self, scenario, policy="plain"):
         with tempfile.TemporaryDirectory() as home:
-            result = subprocess.run(["java", "-cp", self.classes, "io.github.xukai1567.idroid.NetworkDnsReplay",
+            result = subprocess.run(["java", "-cp", self.classes, "io.github.z65862673.idroid.NetworkDnsReplay",
                                      home, scenario, policy], capture_output=True, text=True)
             self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
 

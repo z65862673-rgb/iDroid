@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 
-package io.github.xukai1567.idroid;
+package io.github.z65862673.idroid;
 
 /**
  * Host JVM unit tests for MotionAxes display-rotation remapping (vectors, quaternions,

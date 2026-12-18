@@ -2,7 +2,7 @@
 
 本分支（`ultimate`）基于上游 [tiann/iDroid](https://github.com/tiann/iDroid) 的 `main` @ `d3be70f`（v0.10 之后），把 2026-12-18 快照时仍处于打开状态、经自动化审查与冲突检查后确认可安全合入的拉取请求整合在一起，并完成 fork 品牌化与本地构建。
 
-- Fork 仓库：<https://github.com/xukai1567-stack/iDroid>
+- Fork 仓库：<https://github.com/z65862673-rgb/iDroid>
 - 基线：`tiann/iDroid` `d3be70f`（Attach disk images (.dmg, sparse) in the macOS guest (#2764)）
 - 快照数据：1473 个历史 PR 中 126 个仍打开；已合并 44 个可无冲突合入的开放 PR。
 
@@ -82,9 +82,9 @@
 上游许可证（GPL-3.0-or-later）第 7(e) 条要求修改版不得沿用原名、原包名与原图；本 fork 已全部改名：
 
 - 应用名：`iDroid Ultimate`（AndroidManifest `android:label`、欢迎页 `welcome_title`）
-- 包名 / Java 包 / JNI 符号：`io.github.xukai1567.idroid`（原 `dev.idroid.panel`），197 个跟踪文件中的引用同步更新；JNI 符号 `io_github_xukai1567_idroid`。
+- 包名 / Java 包 / JNI 符号：`io.github.z65862673.idroid`（原 `dev.idroid.panel`），197 个跟踪文件中的引用同步更新；JNI 符号 `io_github_z65862673_idroid`。
 - 启动器图标、单色图标与开机动画配色：由原绿色 `#3DDC84` 改为紫色 `#8B5CF6`，经 `tools/gen_logo.py` 重新生成；`BootAnimation.java` 同步。
-- 更新检查指向 fork 仓库 `xukai1567-stack/iDroid`（上游 release 源不适用于本构建；若 fork 尚未发布 release，更新检查将找不到新版本，属预期）。
+- 更新检查指向 fork 仓库 `z65862673-rgb/iDroid`（上游 release 源不适用于本构建；若 fork 尚未发布 release，更新检查将找不到新版本，属预期）。
 - 保留上游 LICENSE、NOTICES 与署名；提交均带 `Signed-off-by`（DCO）。
 
 ## 4. 构建说明与产物
@@ -119,7 +119,7 @@
 
 ```sh
 # 从 fork 获取
-git clone -b ultimate https://github.com/xukai1567-stack/iDroid.git
+git clone -b ultimate https://github.com/z65862673-rgb/iDroid.git
 # 本机构建（工具链需已就位，参考 scripts/build.sh / build-apk.sh 的环境变量）
 source build/env.sh && scripts/build.sh && scripts/build-fwprep.sh android && VERSION_NAME=1.0-ultimate scripts/build-apk.sh
 ```
